@@ -1,0 +1,16 @@
+<html>
+<body>
+<video autoplay playsinline style="width:100%"></video>
+
+<script>
+navigator.mediaDevices.getUserMedia({ video: true })
+.then(stream => {
+  document.querySelector("video").srcObject = stream;
+})
+.catch(err => {
+  alert("Camera error: " + err);
+});
+</script>
+
+</body>
+</html>
